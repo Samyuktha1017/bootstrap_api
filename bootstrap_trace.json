@@ -1,0 +1,32 @@
+{
+  "goalMatchedKeywords": [
+    "resolve",
+    "refund",
+    "request",
+    "quickly",
+    "by",
+    "verifying",
+    "eligibility,",
+    "validating",
+    "identity,",
+    "and",
+    "approving",
+    "payment",
+    "reversal"
+  ],
+  "stepsSelected": [
+    "check refund eligibility",
+    "approve refund transaction",
+    "notify customer of refund status"
+  ],
+  "capabilitiesAvailable": [
+    "check refund eligibility",
+    "validate customer identity",
+    "approve refund transaction",
+    "notify customer of refund status",
+    "log refund transaction in database",
+    "perform fraud check before refund",
+    "escalate refund for VIP customers"
+  ],
+  "knowledgeUsed": 5
+}

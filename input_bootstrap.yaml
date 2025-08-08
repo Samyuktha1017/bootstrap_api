@@ -1,0 +1,38 @@
+GoalSpec: "Resolve refund request quickly by verifying eligibility, validating identity, and approving payment reversal"
+
+CapabilitySet:
+  - "check refund eligibility"
+  - "validate customer identity"
+  - "approve refund transaction"
+  - "notify customer of refund status"
+  - "log refund transaction in database"
+  - "perform fraud check before refund"
+  - "escalate refund for VIP customers"
+
+KnowledgeFragments:
+  - name: "escalate complaint"
+    description: "Handle unresolved refund requests and route to escalation team"
+  - name: "priority escalation"
+    description: "Fast-track refunds for VIP or high-value customers"
+  - name: "fraud check"
+    description: "Verify transaction legitimacy before approving refund"
+  - name: "partial refund handling"
+    description: "Handle cases where only part of the payment is refunded"
+  - name: "auto-approval"
+    description: "Automatically approve low-value refunds without manual review"
+
+
+
+    
+# GoalSpec: "Resolve refund request quickly"
+# CapabilitySet:
+#   - "check eligibility"
+#   - "validate user identity"
+#   - "approve refund"
+#   - "notify customer"
+#   - "log transaction"
+# KnowledgeFragments:
+#   - name: "escalate complaint"
+#     description: "Handle unresolved refund"
+#   - name: "priority escalation"
+#     description: "Fast-track refunds for VIP users"
